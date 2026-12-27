@@ -1,0 +1,5 @@
+# compiled object files
+*.o
+
+# the program built by make
+/msh
